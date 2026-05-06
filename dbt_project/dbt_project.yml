@@ -1,0 +1,15 @@
+name: 'streamforge'
+version: '1.0.0'
+config-version: 2
+profile: 'streamforge'
+
+model-paths: ["models"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  streamforge:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

@@ -1,0 +1,6 @@
+apache-airflow-providers-apache-spark==4.8.0
+dbt-duckdb==1.7.3
+great_expectations==0.18.11
+duckdb==0.10.1
+psycopg2-binary==2.9.9
+pyspark==3.5.1
